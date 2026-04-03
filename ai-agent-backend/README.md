@@ -43,7 +43,7 @@ A full-stack agentic RAG (Retrieval-Augmented Generation) application that allow
 
 2. **Install dependencies**
    ```bash
-   npm run install:all
+   npm install
    ```
 
 3. **Environment Configuration**
