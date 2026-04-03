@@ -78,29 +78,25 @@ This starts both the server (port 3001) and client (port 5173) concurrently.
 ### Individual Services
 ```bash
 # Server only
-npm run dev:server
-
-# Client only  
-npm run dev:client
+node server.js
 ```
 
 ## 📁 Project Structure
 
 ```
 agentic-personal-assistant/
-├── server/                 # Backend API server
-│   ├── index.js           # Express server and API routes
+├──  ai-agent-bakend/                 # Backend API server
+│   ├── server.js           # Express server and API routes
 │   ├── agent.js           # Agent logic and memory management
 │   ├── tools.js           # Knowledge base search tool
 │   ├── ingest.js          # PDF ingestion pipeline
 │   └── package.json       # Server dependencies
-├── client/                # Frontend React app
+├── ai-agent/                # Frontend React app
 │   ├── src/
 │   │   ├── App.jsx        # Main application component
 │   │   ├── App.css        # ChatGPT-like styling
 │   │   └── main.jsx       # React entry point
 │   └── package.json       # Client dependencies
-├── .env.example           # Environment variables template
 ├── package.json           # Root package with scripts
 └── README.md              # This file
 ```
